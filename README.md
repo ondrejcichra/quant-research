@@ -10,6 +10,9 @@ Kompletní výzkumy, zdrojové kódy a datové exporty jsou dostupné zde: **[ci
 
 ## Knihovna výzkumů
 
+- 📁 **[15. Dvě úrovně backtestu: Databázové jádro vs. simulace živé infrastruktury](15-vektorovy-backtest-vs-live-simulace/)**
+  - *Rozdíl mezi vektorovým Numba jádrem v RAM a end-to-end simulací produkčního UDP/ZeroMQ stacku v Turbo režimu i 1:1 reálném čase.*
+   
 - 📁 **[14. Nízkolatenční můstek Sierra Chart → Python: Architektura a kód](14-sierra-chart-python-bridge/)**
   * *Nativní C++ konektor, obcházení I/O bottlenecků a asynchronní ZeroMQ/DuckDB engine pro non-blocking přenos živých dat.*
 
